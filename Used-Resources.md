@@ -1,6 +1,6 @@
 ## Icon
-The icon is taken from [here](https://www.iconfinder.com/snipicons)   
-under the [http://creativecommons.org/licenses/by-nc/3.0/](http://creativecommons.org/licenses/by-nc/3.0/)
+The icon for the application is used under the [Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0)](http://creativecommons.org/licenses/by-nc/3.0/) license.  
+It can be found [here](https://www.iconfinder.com/snipicons)
 
 ## Newtonsoft.Json
 The application uses Newtonsoft.Json 8.0.3  
